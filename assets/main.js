@@ -204,7 +204,7 @@
   onScroll();
 
   if (!reduce) {
-    document.querySelectorAll('.card, .thanks-card, .version-card, .product-card').forEach(function (card) {
+    document.querySelectorAll('.card, .thanks-card, .version-card, .product-card, .compare-panel').forEach(function (card) {
       card.addEventListener('mousemove', function (e) {
         var r = card.getBoundingClientRect();
         var px = (e.clientX - r.left) / r.width;
