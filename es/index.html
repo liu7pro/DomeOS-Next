@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es" data-color-mode="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DomeOS-Next — restar sobre la versión original</title>
+<meta name="description" content="DomeOS-Next es el sistema simplificado que DomeOS Team creó a partir de Windows original; conserva los controladores, las actualizaciones y los componentes esenciales y solo elimina las cargas innecesarias." />
+<meta name="theme-color" content="#070b13" id="themeColor" />
+<meta name="color-scheme" content="dark light" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="DomeOS-Next — restar sobre la versión original" />
+<meta property="og:description" content="Solución de simplificación basada en Windows original que conserva los controladores, las actualizaciones y los componentes esenciales." />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('dn-theme');
+      var mode = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-color-mode', mode);
+    } catch (e) {}
+  })();
+</script>
+<style>html{background:#070b13}html[data-color-mode="light"]{background:#f4f7fd}</style>
+<link rel="stylesheet" href="../assets/theme.css" />
+<link rel="stylesheet" href="../assets/style.css?v=10" />
+<link rel="stylesheet" href="../assets/evolve.css?v=2" />
+<link rel="stylesheet" href="../assets/glass-finish.css?v=2" />
+<link rel="stylesheet" href="../assets/nav-unify.css?v=2" />
+<link rel="stylesheet" href="../assets/refine.css?v=2" />
+<link rel="alternate" hreflang="zh-CN" href="https://liu7pro.github.io/DomeOS-Next/">
+<link rel="alternate" hreflang="en" href="https://liu7pro.github.io/DomeOS-Next/en/">
+<link rel="alternate" hreflang="ja" href="https://liu7pro.github.io/DomeOS-Next/ja/">
+<link rel="alternate" hreflang="ko" href="https://liu7pro.github.io/DomeOS-Next/ko/">
+<link rel="alternate" hreflang="es" href="https://liu7pro.github.io/DomeOS-Next/es/">
+<link rel="alternate" hreflang="fr" href="https://liu7pro.github.io/DomeOS-Next/fr/">
+<link rel="alternate" hreflang="de" href="https://liu7pro.github.io/DomeOS-Next/de/">
+<link rel="alternate" hreflang="ru" href="https://liu7pro.github.io/DomeOS-Next/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Next/zh-TW/">
+<link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Next/">
+<link rel="stylesheet" href="../assets/kit/kit.css">
+</head>
+<body>
+
+<div class="page-curtain" aria-hidden="true"></div>
+
+<div class="bg-scene" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav-inner">
+    <a class="brand" href="#" aria-label="Inicio de DomeOS-Next">
+      <img src="../assets/logo.svg" alt="" />
+      <span>DomeOS-Next</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <span class="nav-hover" aria-hidden="true"></span>
+      <a href="#idea">Filosofía</a>
+      <a href="#compare">Alcance de la simplificación</a>
+      <a href="#features">Características</a>
+      <a href="#get">Obtener</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/">Acerca de</a>
+      <a class="nav-privacy" href="https://liu7pro.github.io/DomeOS-Team/es/legal.html" aria-label="Acuerdo de usuario y política de privacidad">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+        Privacidad
+      </a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" />
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">Descargar</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir el menú" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge">
+          <img src="../assets/logo.svg" alt="" />
+          <b>DomeOS Team</b> · Simplificado a partir de la versión original
+        </div>
+
+        <h1>DomeOS<span>-Next</span></h1>
+        <p class="lead">
+          Restar sobre el Windows original.<br />
+          Conserva los controladores, las actualizaciones y los componentes esenciales,<strong>Solo se eliminan las cargas innecesarias</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg>
+            Obtener DomeOS-Next
+          </a>
+          <a class="btn btn-ghost" href="#compare">Ver el alcance de la simplificación</a>
+        </div>
+
+        <p class="hero-note">Creado por CangQiong01 y wslaoliu7a · Ya disponible</p>
+      </div>
+
+      <div class="window-wrap" data-reveal style="--d:.08s">
+        <div class="shot-frame">
+          <div class="shot-head">
+            <img src="../assets/logo.svg" alt="" />
+            <span>DomeOS-Next · Escritorio real</span>
+            <span class="shot-badge">Base original · Producción simplificada</span>
+          </div>
+          <div class="shot-screen">
+            <img class="shot-img shot-light" src="../assets/preview-light.jpg" alt="Vista previa del escritorio de DomeOS-Next en modo claro" />
+            <img class="shot-img shot-dark" src="../assets/preview-dark.jpg" alt="Vista previa del escritorio de DomeOS-Next en modo oscuro" />
+          </div>
+        </div>
+        <span class="shot-chip c1"><i></i>Controladores conservados</span>
+        <span class="shot-chip c2"><i></i>Actualizaciones conservadas</span>
+        <span class="shot-chip c3"><i></i>Preinstalación simplificada</span>
+      </div>
+
+      <div class="hero-stats">
+        <div><b>Base original</b><span>Se conserva la estructura completa de Windows</span></div>
+        <div><b>Producción simplificada</b><span>Eliminar las cargas en segundo plano innecesarias</span></div>
+        <div><b>Mantenimiento a largo plazo</b><span>Se conservan los controladores y la capacidad de actualización</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="idea">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Philosophy</span>
+        <h2 class="section-title">Restar, pero también sumar</h2>
+        <p class="section-sub">Lo que se resta son cargas; lo que se suma es estabilidad, compatibilidad y disponibilidad a largo plazo.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">01</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3.4 0 4.6-3.2 5.4-6.4C10.2 7.4 11.3 4 15 4c2.5 0 4 1.6 4 3.7 0 2.3-1.6 3.6-3.3 4.6" /><path d="M4 20h4.5" /><path d="M4 14h2.8" /></svg></div>
+          <h3>Menos residentes</h3>
+          <p>Reduce los servicios en segundo plano y los elementos de inicio automático para dejar los recursos a los programas que realmente se están ejecutando.</p>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">02</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.6c0 4.3 2.9 8.1 7 9.4 4.1-1.3 7-5.1 7-9.4V6l-7-3Z" /><path d="m9 12 2.1 2.1L15.3 10" /></svg></div>
+          <h3>Cambios más estables</h3>
+          <p>Cada ajuste prioriza la compatibilidad y evita introducir nuevos problemas en aras de la ligereza.</p>
+        </article>
+        <article class="card" data-reveal style="--d:.1s">
+          <span class="card-index">03</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3" /><path d="M20 5v6h-6" /></svg></div>
+          <h3>Ciclo de vida más largo</h3>
+          <p>Conserva los controladores y la capacidad de actualización del sistema; tras la simplificación sigue siendo un Windows completo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">What Changes</span>
+        <h2 class="section-title">Qué se conserva y qué se elimina</h2>
+        <p class="section-sub">No creamos otro sistema: solo eliminamos de la estructura original las partes que no hacen falta.</p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-panel" data-reveal style="--d:.02s">
+          <h3><span class="dot"></span>se conservan</h3>
+          <p>Que el sistema funcione bien y durante mucho tiempo es la premisa de la simplificación.</p>
+          <ul class="check-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              Compatibilidad con controladores de hardware y periféricos
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              Capacidad de actualización de Windows
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              Componentes esenciales y funciones habituales
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              Compatibilidad con programas y juegos habituales
+            </li>
+          </ul>
+        </div>
+
+        <div class="compare-panel is-removed" data-reveal style="--d:.06s">
+          <h3><span class="dot"></span>Simplificación</h3>
+          <p>Solo se modifica lo que no aporta nada al uso diario.</p>
+          <ul class="check-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              Aplicaciones preinstaladas redundantes
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              Servicios en segundo plano innecesarios
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              Contenido recomendado y espacios publicitarios
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              Tareas programadas y elementos residentes redundantes
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Features</span>
+        <h2 class="section-title">Ligero, pero sin concesiones</h2>
+        <p class="section-sub">Cuatro criterios que definen lo que DomeOS-Next conserva y lo que elimina.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">01</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3.4 0 4.6-3.2 5.4-6.4C10.2 7.4 11.3 4 15 4c2.5 0 4 1.6 4 3.7 0 2.3-1.6 3.6-3.3 4.6" /><path d="M4 20h4.5" /><path d="M4 14h2.8" /></svg></div>
+          <h3>Carga ligera</h3>
+          <p>Reduce las aplicaciones preinstaladas y los componentes redundantes, acorta el tiempo de arranque y disminuye el consumo de recursos en reposo.</p>
+          <div class="tags"><span>Preinstalación simplificada</span><span>Reducir el consumo</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">02</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8.5 4.5L12 12 3.5 7.5 12 3Z" /><path d="m4.5 12 7.5 4 7.5-4" /><path d="m4.5 16.5 7.5 4 7.5-4" /></svg></div>
+          <h3>Funcionalidad completa</h3>
+          <p>Los componentes esenciales y las funciones habituales se mantienen íntegros, por lo que el trabajo diario, el ocio y el uso de periféricos no se ven afectados.</p>
+          <div class="tags"><span>Se conserva lo esencial</span><span>Apto para el uso diario</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">03</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.4" /><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" /></svg></div>
+          <h3>Compatibilidad de controladores</h3>
+          <p>Se conserva la compatibilidad con los controladores de hardware, reduciendo en lo posible los problemas de compatibilidad de dispositivos derivados de la simplificación.</p>
+          <div class="tags"><span>Compatibilidad con controladores</span><span>Compatibilidad de hardware</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">04</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3" /><path d="M20 5v6h-6" /></svg></div>
+          <h3>Mantenible a largo plazo</h3>
+          <p>Se conserva la capacidad de actualización del sistema, de modo que las correcciones y ajustes posteriores se puedan aplicar de forma continua.</p>
+          <div class="tags"><span>Actualizaciones del sistema</span><span>Seguimiento continuo</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="family">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">System Line</span>
+        <h2 class="section-title">Dos líneas de sistema, un mismo objetivo</h2>
+        <p class="section-sub">FireflyOS y DomeOS-Next cubren distintas generaciones de Windows con el mismo enfoque.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card product-card" data-reveal style="--d:.02s">
+          <div class="product-top">
+            <img src="../assets/fireflyos.svg" alt="" />
+            <h3>FireflyOS</h3>
+            <span class="state">Ya disponible</span>
+          </div>
+          <p>Versión simplificada que cubre Windows 7 / 8.1 / 10 / 11 con la luciérnaga como tema visual.</p>
+          <a class="product-link" href="https://liu7pro.github.io/FireflyOS/es/">Visitar el sitio web oficial →</a>
+        </article>
+
+        <article class="card product-card" data-reveal style="--d:.06s">
+          <div class="product-top">
+            <img src="../assets/logo.svg" alt="" />
+            <h3>DomeOS-Next</h3>
+            <span class="state">Página actual</span>
+          </div>
+          <p>Solución de simplificación basada en Windows original que equilibra la funcionalidad completa con el bajo consumo.</p>
+          <a class="product-link" href="https://liu7pro.github.io/DomeOS-Team/es/">Conocer al equipo →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="thanks">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Acknowledgements</span>
+        <h2 class="section-title">Lista de agradecimientos</h2>
+        <p class="section-sub">Gracias a todas las personas que han participado en la creación, han aportado sugerencias y han apoyado DomeOS-Next.</p>
+      </div>
+
+      <div class="thanks-grid">
+        <a class="thanks-card" href="https://space.bilibili.com/1834614293" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/wslaoliu7a.jpg" alt="" />
+          <div><b>wslaoliu7a</b><span>Creador de DomeOS-Next &amp; FireflyOS 10/11</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1227511340" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/vmwarely14.jpg" alt="" />
+          <div><b>VMwareLY14</b><span>Creador de FireflyOS 7/8.1</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1995157657" target="_blank" rel="noopener" data-reveal style="--d:.08s">
+          <img src="../assets/people/cangqiong01.jpg" alt="" />
+          <div><b>CangQiong01</b><span>Obra representativa: DomeOS-2301</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/3493112219437191" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/szyiye.jpg" alt="" />
+          <div><b>szyiye</b><span>Enviar sugerencias para FireflyOS &amp; DomeOS-Next</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1614911881" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/legspcpd.jpg" alt="" />
+          <div><b>LegspCpd</b><span>Proveedor pan.legspcpd.top</span></div>
+        </a>
+        <a class="thanks-card" href="https://github.com/Fantasy-XY808" target="_blank" rel="noopener" data-reveal style="--d:.08s">
+          <img src="../assets/people/fantasy-xy808.jpg" alt="" />
+          <div><b>Fantasy-XY808</b><span>Creador de Soto Player-Community</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="special-thanks">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Special Thanks</span>
+        <h2 class="section-title">Agradecimientos especiales</h2>
+        <p class="section-sub">Gracias a los amigos que han aportado herramientas y materiales para DomeOS-Next.</p>
+      </div>
+
+      <div class="thanks-grid two">
+        <a class="thanks-card" href="https://space.bilibili.com/449530793" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/elevator5500ap.jpg" alt="" />
+          <div><b>Elevator5500ap</b><span>Compatibilidad con paquetes de temas</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/3494369573210315" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/fengxinzi.jpg" alt="" />
+          <div><b>风信子_official</b><span>Herramienta de transparencia del menú contextual / tutorial de appx</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="get">
+    <div class="container">
+      <div class="cta-panel" data-reveal>
+        <img src="../assets/logo.svg" alt="" />
+        <div class="cta-text">
+          <h2>Obtener DomeOS-Next</h2>
+          <p>El paquete de instalación se ofrece a través del almacenamiento en la nube de DomeOS Team; para la información de versiones y para informar de problemas, puedes unirte al grupo de QQ.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">Ir a la descarga</a>
+          <a class="btn btn-ghost" href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=lsKOJb8erMGhbsJXod%2B0XTAJxQ8RF/%2BQDX3nmfKz8e3SiW0r%2B7hkaf/28XpO9nh5&amp;busi_data=eyJncm91cENvZGUiOiIxMDQ5NTQyNDIwIiwidG9rZW4iOiJ4a1FiQUh0Q21RVmZxanIxY2dqbWt4aGc0bFlTWHdSUWsyQXdObTZ2cWdiSGEwT052ZmpMKzJ1WmozRFE4NWJEIiwidWluIjoiMTEwMTA5MzIwMyJ9&amp;data=-XsAtAnDk5faXxqsnAo9xvDbPF-DuU3LQBIiDjzuflaYwJnzTMtLfC0toC08eZRQzPF8kByGo5tEKezTOdJegwe347--ObzlwH6d-yCqGNU&amp;svctype=5&amp;tempid=h5_group_info" target="_blank" rel="noopener">Unirse al grupo de QQ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#">
+        <img src="../assets/logo.svg" alt="" />
+        <span>DomeOS-Next</span>
+      </a>
+      <p>Sistema simplificado creado por DomeOS Team a partir de Windows original, que conserva los controladores, las actualizaciones y los componentes esenciales.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Productos</h4>
+      <a href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">Obtener DomeOS-Next</a>
+      <a href="#compare">Alcance de la simplificación</a>
+      <a href="#features">Funciones y características</a>
+    </div>
+    <div class="footer-col">
+      <h4>Recursos</h4>
+      <a href="https://github.com/liu7pro/DomeOS-Next" target="_blank" rel="noopener">Repositorio de GitHub</a>
+      <a href="https://github.com/liu7pro/DomeOS-Next/releases" target="_blank" rel="noopener">Publicación de versiones</a>
+      <a href="https://github.com/liu7pro/DomeOS-Next/issues" target="_blank" rel="noopener">Comentarios sobre problemas</a>
+    </div>
+    <div class="footer-col">
+      <h4>Acerca de</h4>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/">Sobre el equipo</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/legal.html">Acuerdo de usuario y privacidad</a>
+      <a href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">Requisitos del sistema</a>
+    </div>
+    <div class="footer-col">
+      <h4>Enlaces de amistad</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/es/">Sitio web oficial de FireflyOS</a>
+      <a href="https://cangqiong01.github.io/" target="_blank" rel="noopener">DomeOS Technology</a>
+      <a href="https://www.legspcpd.top/" target="_blank" rel="noopener">Blog de LegspCpd</a>
+      <a href="https://blog.szyiye.cn" target="_blank" rel="noopener">Blog de szyiye</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <div class="footer-legal">
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/legal.html">Privacidad</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/legal.html">Condiciones de uso</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/about.html">Marcas</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/es/">© <span id="year">2026</span> DomeOS Team</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=12"></script>
+<script src="../assets/glass-pointer.js?v=1"></script>
+<script src="../assets/kit/kit.js" data-site-root="/DomeOS-Next/" defer></script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-color-mode="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DomeOS-Next — 在原版之上做減法</title>
+<meta name="description" content="DomeOS-Next 是 DomeOS Team 基於原版 Windows 打造的精簡系統，保留驅動程式、更新與核心元件，只拿走不必要的負擔。" />
+<meta name="theme-color" content="#070b13" id="themeColor" />
+<meta name="color-scheme" content="dark light" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="DomeOS-Next — 在原版之上做減法" />
+<meta property="og:description" content="基於原版 Windows 的精簡方案，保留驅動程式、更新與核心元件。" />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('dn-theme');
+      var mode = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-color-mode', mode);
+    } catch (e) {}
+  })();
+</script>
+<style>html{background:#070b13}html[data-color-mode="light"]{background:#f4f7fd}</style>
+<link rel="stylesheet" href="../assets/theme.css" />
+<link rel="stylesheet" href="../assets/style.css?v=10" />
+<link rel="stylesheet" href="../assets/evolve.css?v=2" />
+<link rel="stylesheet" href="../assets/glass-finish.css?v=2" />
+<link rel="stylesheet" href="../assets/nav-unify.css?v=2" />
+<link rel="stylesheet" href="../assets/refine.css?v=2" />
+<link rel="alternate" hreflang="zh-CN" href="https://liu7pro.github.io/DomeOS-Next/">
+<link rel="alternate" hreflang="en" href="https://liu7pro.github.io/DomeOS-Next/en/">
+<link rel="alternate" hreflang="ja" href="https://liu7pro.github.io/DomeOS-Next/ja/">
+<link rel="alternate" hreflang="ko" href="https://liu7pro.github.io/DomeOS-Next/ko/">
+<link rel="alternate" hreflang="es" href="https://liu7pro.github.io/DomeOS-Next/es/">
+<link rel="alternate" hreflang="fr" href="https://liu7pro.github.io/DomeOS-Next/fr/">
+<link rel="alternate" hreflang="de" href="https://liu7pro.github.io/DomeOS-Next/de/">
+<link rel="alternate" hreflang="ru" href="https://liu7pro.github.io/DomeOS-Next/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Next/zh-TW/">
+<link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Next/">
+<link rel="stylesheet" href="../assets/kit/kit.css">
+</head>
+<body>
+
+<div class="page-curtain" aria-hidden="true"></div>
+
+<div class="bg-scene" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav-inner">
+    <a class="brand" href="#" aria-label="DomeOS-Next 首頁">
+      <img src="../assets/logo.svg" alt="" />
+      <span>DomeOS-Next</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="主導覽">
+      <span class="nav-hover" aria-hidden="true"></span>
+      <a href="#idea">理念</a>
+      <a href="#compare">精簡範圍</a>
+      <a href="#features">特性</a>
+      <a href="#get">取得</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">關於</a>
+      <a class="nav-privacy" href="https://liu7pro.github.io/DomeOS-Team/zh-TW/legal.html" aria-label="使用者協議與隱私權政策">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+        隱私權
+      </a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切換深淺色模式" aria-pressed="false">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" />
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">下載</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge">
+          <img src="../assets/logo.svg" alt="" />
+          <b>DomeOS Team</b> · 基於原版精簡
+        </div>
+
+        <h1>DomeOS<span>-Next</span></h1>
+        <p class="lead">
+          在原版 Windows 之上做減法。<br />
+          保留驅動程式、更新與核心元件，<strong>只拿走不必要的負擔</strong>。
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg>
+            取得 DomeOS-Next
+          </a>
+          <a class="btn btn-ghost" href="#compare">查看精簡範圍</a>
+        </div>
+
+        <p class="hero-note">由 CangQiong01 與 wslaoliu7a 製作 · 已上線</p>
+      </div>
+
+      <div class="window-wrap" data-reveal style="--d:.08s">
+        <div class="shot-frame">
+          <div class="shot-head">
+            <img src="../assets/logo.svg" alt="" />
+            <span>DomeOS-Next · 實際桌面</span>
+            <span class="shot-badge">原版基底 · 精簡製作</span>
+          </div>
+          <div class="shot-screen">
+            <img class="shot-img shot-light" src="../assets/preview-light.jpg" alt="DomeOS-Next 淺色模式桌面預覽" />
+            <img class="shot-img shot-dark" src="../assets/preview-dark.jpg" alt="DomeOS-Next 深色模式桌面預覽" />
+          </div>
+        </div>
+        <span class="shot-chip c1"><i></i>驅動程式保留</span>
+        <span class="shot-chip c2"><i></i>更新保留</span>
+        <span class="shot-chip c3"><i></i>預裝精簡</span>
+      </div>
+
+      <div class="hero-stats">
+        <div><b>原版基底</b><span>保留完整的 Windows 結構</span></div>
+        <div><b>精簡製作</b><span>拿走不必要的背景負擔</span></div>
+        <div><b>長期維護</b><span>驅動程式與更新能力保留</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="idea">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Philosophy</span>
+        <h2 class="section-title">做減法，也做加法</h2>
+        <p class="section-sub">減掉的是負擔，加上的是穩定、相容與長期可用。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">01</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3.4 0 4.6-3.2 5.4-6.4C10.2 7.4 11.3 4 15 4c2.5 0 4 1.6 4 3.7 0 2.3-1.6 3.6-3.3 4.6" /><path d="M4 20h4.5" /><path d="M4 14h2.8" /></svg></div>
+          <h3>更少的常駐</h3>
+          <p>收斂背景服務與自動啟動項目，把資源留給真正在執行的程式。</p>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">02</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.6c0 4.3 2.9 8.1 7 9.4 4.1-1.3 7-5.1 7-9.4V6l-7-3Z" /><path d="m9 12 2.1 2.1L15.3 10" /></svg></div>
+          <h3>更穩的改動</h3>
+          <p>每一項調整都優先考慮相容性，避免為了輕量引入新的問題。</p>
+        </article>
+        <article class="card" data-reveal style="--d:.1s">
+          <span class="card-index">03</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3" /><path d="M20 5v6h-6" /></svg></div>
+          <h3>更長的生命週期</h3>
+          <p>保留驅動程式與系統更新能力，精簡之後依然是一套完整的 Windows。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">What Changes</span>
+        <h2 class="section-title">什麼被保留，什麼被拿走</h2>
+        <p class="section-sub">不做另一套系統，只在原版的結構裡刪去不需要的部分。</p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-panel" data-reveal style="--d:.02s">
+          <h3><span class="dot"></span>保留</h3>
+          <p>系統能正常用、能長期用，是精簡的前提。</p>
+          <ul class="check-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              硬體驅動程式與外接裝置支援
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              Windows 更新能力
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              核心元件與常用功能
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.4 12.2 2.4 2.4 4.8-5" /></svg>
+              日常軟體與遊戲相容性
+            </li>
+          </ul>
+        </div>
+
+        <div class="compare-panel is-removed" data-reveal style="--d:.06s">
+          <h3><span class="dot"></span>精簡</h3>
+          <p>只處理對日常使用沒有幫助的部分。</p>
+          <ul class="check-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              冗餘預裝應用程式
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              不必要的背景服務
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              推薦內容與廣告版位
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12h7" /></svg>
+              冗餘排程任務與常駐項目
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Features</span>
+        <h2 class="section-title">輕量，但不將就</h2>
+        <p class="section-sub">四個方向，構成 DomeOS-Next 的取捨標準。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">01</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3.4 0 4.6-3.2 5.4-6.4C10.2 7.4 11.3 4 15 4c2.5 0 4 1.6 4 3.7 0 2.3-1.6 3.6-3.3 4.6" /><path d="M4 20h4.5" /><path d="M4 14h2.8" /></svg></div>
+          <h3>輕裝上陣</h3>
+          <p>減少預裝應用程式與冗餘元件，縮短開機時間，降低閒置時的資源佔用。</p>
+          <div class="tags"><span>精簡預裝</span><span>降低佔用</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">02</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8.5 4.5L12 12 3.5 7.5 12 3Z" /><path d="m4.5 12 7.5 4 7.5-4" /><path d="m4.5 16.5 7.5 4 7.5-4" /></svg></div>
+          <h3>功能完整</h3>
+          <p>核心元件與常用功能保持完整，日常辦公、娛樂與外接裝置使用不受影響。</p>
+          <div class="tags"><span>核心保留</span><span>日常可用</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.02s">
+          <span class="card-index">03</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.4" /><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" /></svg></div>
+          <h3>驅動程式相容</h3>
+          <p>保留硬體驅動程式支援，盡可能減少因精簡帶來的裝置相容問題。</p>
+          <div class="tags"><span>驅動程式支援</span><span>硬體相容</span></div>
+        </article>
+        <article class="card" data-reveal style="--d:.06s">
+          <span class="card-index">04</span>
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3" /><path d="M20 5v6h-6" /></svg></div>
+          <h3>持續可維護</h3>
+          <p>保留系統更新能力，後續修正與調整可以持續跟進。</p>
+          <div class="tags"><span>系統更新</span><span>持續跟進</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="family">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">System Line</span>
+        <h2 class="section-title">兩條系統線，一個目標</h2>
+        <p class="section-sub">FireflyOS 與 DomeOS-Next 涵蓋不同世代的 Windows，思路一致。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card product-card" data-reveal style="--d:.02s">
+          <div class="product-top">
+            <img src="../assets/fireflyos.svg" alt="" />
+            <h3>FireflyOS</h3>
+            <span class="state">已上線</span>
+          </div>
+          <p>涵蓋 Windows 7 / 8.1 / 10 / 11，以流螢為視覺主題的精簡版本。</p>
+          <a class="product-link" href="https://liu7pro.github.io/FireflyOS/zh-TW/">造訪官網 →</a>
+        </article>
+
+        <article class="card product-card" data-reveal style="--d:.06s">
+          <div class="product-top">
+            <img src="../assets/logo.svg" alt="" />
+            <h3>DomeOS-Next</h3>
+            <span class="state">目前頁面</span>
+          </div>
+          <p>基於原版 Windows 的精簡方案，在完整功能與低佔用之間取平衡。</p>
+          <a class="product-link" href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">了解團隊 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="thanks">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Acknowledgements</span>
+        <h2 class="section-title">鳴謝名單</h2>
+        <p class="section-sub">感謝每一位參與製作、提供建議與支援 DomeOS-Next 的人。</p>
+      </div>
+
+      <div class="thanks-grid">
+        <a class="thanks-card" href="https://space.bilibili.com/1834614293" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/wslaoliu7a.jpg" alt="" />
+          <div><b>wslaoliu7a</b><span>DomeOS-Next &amp; FireflyOS 10/11 製作者</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1227511340" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/vmwarely14.jpg" alt="" />
+          <div><b>VMwareLY14</b><span>FireflyOS 7/8.1 製作者</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1995157657" target="_blank" rel="noopener" data-reveal style="--d:.08s">
+          <img src="../assets/people/cangqiong01.jpg" alt="" />
+          <div><b>CangQiong01</b><span>代表作：DomeOS-2301</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/3493112219437191" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/szyiye.jpg" alt="" />
+          <div><b>szyiye</b><span>為 FireflyOS &amp; DomeOS-Next 提供建議</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/1614911881" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/legspcpd.jpg" alt="" />
+          <div><b>LegspCpd</b><span>pan.legspcpd.top 提供者</span></div>
+        </a>
+        <a class="thanks-card" href="https://github.com/Fantasy-XY808" target="_blank" rel="noopener" data-reveal style="--d:.08s">
+          <img src="../assets/people/fantasy-xy808.jpg" alt="" />
+          <div><b>Fantasy-XY808</b><span>Soto Player-Community 製作者</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="special-thanks">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Special Thanks</span>
+        <h2 class="section-title">特別鳴謝</h2>
+        <p class="section-sub">感謝為 DomeOS-Next 提供工具與素材支援的朋友。</p>
+      </div>
+
+      <div class="thanks-grid two">
+        <a class="thanks-card" href="https://space.bilibili.com/449530793" target="_blank" rel="noopener" data-reveal style="--d:.02s">
+          <img src="../assets/people/elevator5500ap.jpg" alt="" />
+          <div><b>Elevator5500ap</b><span>主題套件支援</span></div>
+        </a>
+        <a class="thanks-card" href="https://space.bilibili.com/3494369573210315" target="_blank" rel="noopener" data-reveal style="--d:.05s">
+          <img src="../assets/people/fengxinzi.jpg" alt="" />
+          <div><b>風信子_official</b><span>右鍵選單透明工具 / appx 教學</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="get">
+    <div class="container">
+      <div class="cta-panel" data-reveal>
+        <img src="../assets/logo.svg" alt="" />
+        <div class="cta-text">
+          <h2>取得 DomeOS-Next</h2>
+          <p>安裝套件透過 DomeOS Team 的網路硬碟提供；版本資訊與問題回饋可加入 QQ 群。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">前往下載</a>
+          <a class="btn btn-ghost" href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=lsKOJb8erMGhbsJXod%2B0XTAJxQ8RF/%2BQDX3nmfKz8e3SiW0r%2B7hkaf/28XpO9nh5&amp;busi_data=eyJncm91cENvZGUiOiIxMDQ5NTQyNDIwIiwidG9rZW4iOiJ4a1FiQUh0Q21RVmZxanIxY2dqbWt4aGc0bFlTWHdSUWsyQXdObTZ2cWdiSGEwT052ZmpMKzJ1WmozRFE4NWJEIiwidWluIjoiMTEwMTA5MzIwMyJ9&amp;data=-XsAtAnDk5faXxqsnAo9xvDbPF-DuU3LQBIiDjzuflaYwJnzTMtLfC0toC08eZRQzPF8kByGo5tEKezTOdJegwe347--ObzlwH6d-yCqGNU&amp;svctype=5&amp;tempid=h5_group_info" target="_blank" rel="noopener">加入 QQ 群</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#">
+        <img src="../assets/logo.svg" alt="" />
+        <span>DomeOS-Next</span>
+      </a>
+      <p>DomeOS Team 基於原版 Windows 打造的精簡系統，保留驅動程式、更新與核心元件。</p>
+    </div>
+    <div class="footer-col">
+      <h4>產品</h4>
+      <a href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">取得 DomeOS-Next</a>
+      <a href="#compare">精簡範圍</a>
+      <a href="#features">功能特性</a>
+    </div>
+    <div class="footer-col">
+      <h4>資源</h4>
+      <a href="https://github.com/liu7pro/DomeOS-Next" target="_blank" rel="noopener">GitHub 儲存庫</a>
+      <a href="https://github.com/liu7pro/DomeOS-Next/releases" target="_blank" rel="noopener">版本發布</a>
+      <a href="https://github.com/liu7pro/DomeOS-Next/issues" target="_blank" rel="noopener">問題回饋</a>
+    </div>
+    <div class="footer-col">
+      <h4>關於</h4>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">關於團隊</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/legal.html">使用者協議與隱私權</a>
+      <a href="https://pan.legspcpd.top/s/qXHm" target="_blank" rel="noopener">系統要求</a>
+    </div>
+    <div class="footer-col">
+      <h4>友情連結</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/zh-TW/">FireflyOS 官網</a>
+      <a href="https://cangqiong01.github.io/" target="_blank" rel="noopener">DomeOS Technology</a>
+      <a href="https://www.legspcpd.top/" target="_blank" rel="noopener">LegspCpd 的部落格</a>
+      <a href="https://blog.szyiye.cn" target="_blank" rel="noopener">szyiye 的部落格</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <div class="footer-legal">
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/legal.html">隱私權</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/legal.html">使用條款</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/about.html">商標</a>
+      <a href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">© <span id="year">2026</span> DomeOS Team</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=12"></script>
+<script src="../assets/glass-pointer.js?v=1"></script>
+<script src="../assets/kit/kit.js" data-site-root="/DomeOS-Next/" defer></script>
+</body>
+</html>
