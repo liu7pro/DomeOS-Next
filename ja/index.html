@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ja" data-color-mode="dark">
+<html lang="ja" data-color-mode="light">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>DomeOS-Next — 標準の上に引き算を</title>
 <meta name="description" content="DomeOS-Next は DomeOS Team が標準の Windows をベースに構築した軽量化システムです。ドライバー、更新、基幹コンポーネントは維持し、不要な負荷だけを取り除きます。" />
-<meta name="theme-color" content="#070b13" id="themeColor" />
-<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#ffffff" id="themeColor" />
+<meta name="color-scheme" content="light dark" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="DomeOS-Next — 標準の上に引き算を" />
 <meta property="og:description" content="標準の Windows を基にした軽量化プラン。ドライバー、更新、基幹コンポーネントを維持します。" />
@@ -17,12 +17,12 @@
       var saved = localStorage.getItem('dn-theme');
       var mode = saved === 'light' || saved === 'dark'
         ? saved
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-color-mode', mode);
     } catch (e) {}
   })();
 </script>
-<style>html{background:#070b13}html[data-color-mode="light"]{background:#f4f7fd}</style>
+<style>html{background:#ffffff}html[data-color-mode="dark"]{background:#111111}</style>
 <link rel="stylesheet" href="../assets/theme.css" />
 <link rel="stylesheet" href="../assets/style.css?v=10" />
 <link rel="stylesheet" href="../assets/evolve.css?v=2" />
@@ -40,6 +40,7 @@
 <link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Next/zh-TW/">
 <link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Next/">
 <link rel="stylesheet" href="../assets/kit/kit.css">
+<link rel="stylesheet" href="../assets/ms-unify.css?v=1" />
 </head>
 <body>
 
